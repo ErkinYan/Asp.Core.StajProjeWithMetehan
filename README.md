@@ -1,0 +1,2 @@
+# Asp.Core.StajProjeWithMetehan
+ProjeDersi
